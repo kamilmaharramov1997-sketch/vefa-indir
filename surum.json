@@ -1,8 +1,8 @@
 {
-  "kod": 6,
-  "ad": "1.0.5",
-  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/vefa-indir/main/Vefa-1.0.5.apk",
-  "ozet": "5745251a53822b1843daffc92c4d19040a0eee7cdfc3f6bcd65ae137981c5a20",
-  "boyut": 35121371,
-  "yenilikler": ["Uygulamanın içinden güncelleme", "Koyu mavi tema ve yeni ikon", "Hatırlatma izinleri ekranı"]
+  "kod": 7,
+  "ad": "1.0.6",
+  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/vefa-indir/main/Vefa-1.0.6.apk",
+  "ozet": "05856b4252b4136e08fd054cb73fb2f0dbe6ad80460c065bdedff093e1374cef",
+  "boyut": 35136507,
+  "yenilikler": ["Daha güvenli kilit ve yedek", "Hatırlatmalar tam vaktinde kurulur", "Geciken görüşme haftada bir hatırlatılır"]
 }
