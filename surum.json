@@ -1,8 +1,8 @@
 {
-  "kod": 7,
-  "ad": "1.0.6",
-  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/vefa-indir/main/Vefa-1.0.6.apk",
-  "ozet": "05856b4252b4136e08fd054cb73fb2f0dbe6ad80460c065bdedff093e1374cef",
-  "boyut": 35136507,
-  "yenilikler": ["Daha güvenli kilit ve yedek", "Hatırlatmalar tam vaktinde kurulur", "Geciken görüşme haftada bir hatırlatılır"]
+  "kod": 8,
+  "ad": "1.0.7",
+  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/vefa-indir/main/Vefa-1.0.7.apk",
+  "ozet": "6785afceafadc8cee281af58357476df64e185eebf08dc153448b03b74f17fd5",
+  "boyut": 35028535,
+  "yenilikler": ["Rehber izni artık istenmiyor, yalnız seçtiğin kişi alınır", "Gizlilik ve veriler bölümü", "Açılışta ve girişte Antispectra yazısı"]
 }
